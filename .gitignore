@@ -1,0 +1,14 @@
+node_modules/
+dist/
+client/dist/
+server/dist/
+.bun-cache/
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.*
+!.env.example
+google-services.json
+.tsbuildinfo*
+audits/

@@ -1,0 +1,8 @@
+{
+  "description": "Shikhar Prep is an exam-preparation platform for NEET UG aspirants (Physics, Chemistry, Biology) and JEE Main / JEE Advanced aspirants (Maths), with an NCERT reader showing PYQs beside the official PDF, resources, syllabus, lectures, PYQ mocks, exam calendar, real colleges, community, and a student dashboard.",
+  "entry": "client/dist/index.html",
+  "name": "Shikhar Prep",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "shikhar-prep"
+}
